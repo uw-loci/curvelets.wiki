@@ -1,6 +1,6 @@
 Latest version: V4.0 Beta
 
- CurveAlign  is a quantitative tool for interpreting the regional interaction between collagen and tumors by assessment of up to ~thirty stromal fiber features, including angle, alignment, and density. CurveAlign can incorporate fiber extraction from CT-FIRE, another open source tool best suited for individual fiber analysis and can use a machine learning Support Vector Machine (SVM) approach to rank disease-associated features.
+ [CurveAlign](https://loci.wisc.edu/software/curvealign) is a quantitative tool for interpreting the regional interaction between collagen and tumors by assessment of up to ~thirty stromal fiber features, including angle, alignment, and density. CurveAlign can incorporate fiber extraction from CT-FIRE, another open source tool best suited for individual fiber analysis and can use a machine learning Support Vector Machine (SVM) approach to rank disease-associated features.
 
  When do I use CurveAlign and when do I use CT-FIRE?
 
@@ -28,7 +28,7 @@ Use linear SVM to rank the importance of fiber features in discriminating images
 
  Main release notes:
 
-    CurveAlign v4.0 Beta major updates (August, 2017):
+    [CurveAlign v4.0 Beta](https://loci.wisc.edu/software/curvealign) major updates (August, 2017):
 
 ·         Add an automatic boundary creation module to automatically  register H&E image with SHG image, and then segment boundaries based on the registered H&E bright field image
 
@@ -54,7 +54,7 @@ Use linear SVM to rank the importance of fiber features in discriminating images
 
 ·         Add the function to combine the results in a selected folder of CurveAlign output.
 
- CurveAlign version 3.0 major updates (December 2014):
+ [CurveAlign version 3.0](https://loci.wisc.edu/software/curvealignV3.0Beta2) major updates (December 2014):
 
 Compared to the version 2.3, its primary change is adding fiber feature extraction from CT-FIRE output
 
@@ -72,41 +72,41 @@ Compared to the version 2.3, its primary change is adding fiber feature extracti
 
 Developers
 
-Yuming Liu (primary contact and lead developer, Aug 2014-)
+[Yuming Liu](http://loci.wisc.edu/people/yuming-liu) (primary contact and lead developer, Aug 2014-)
 
-Adib Keikhosravi (current graduate student developer, Aug 2014-)
+[Adib Keikhosravi](http://loci.wisc.edu/people/adib-keikhosravi) (current graduate student developer, Aug 2014-)
 
-Michael Pinkert (current graduate student developer, May 2017-)
+[Michael Pinkert](http://loci.wisc.edu/people/michael-pinkert) (current graduate student developer, May 2017-)
 
-Guneet Singh Mehta (former graduate student developer, Aug 2014-May 2017)
+[Guneet Singh Mehta](http://loci.wisc.edu/people/guneet-singh-mehta) (former graduate student developer, Aug 2014-May 2017)
 
-Jeremy Bredfeldt (former LOCI PhD student, Jun 2012-  Jul 2014)
+[Jeremy Bredfeldt](http://loci.wisc.edu/people/jeremy-bredfeldt) (former LOCI PhD student, Jun 2012-  Jul 2014)
 
-Carolyn Pehlke (former LOCI PhD student, Jan 2009- May 2012)
+[Carolyn Pehlke](http://loci.wisc.edu/people/carolyn-pehlke) (former LOCI PhD student, Jan 2009- May 2012)
 
  Download
 
-Standalone package for Windows 64 bit
+[Standalone package for Windows 64 bit](https://loci.wisc.edu/sites/default/files/2017-08/CurveAlign%20V4.0%20Beta%20Windows64.zip)
 
-Standalone package for MAC
+[Standalone package for MAC](https://loci.wisc.edu/sites/default/files/2017-08/CurveAlign%20V4.0%20Beta%20Mac.zip)
 
-MATLAB m-files
+[MATLAB m-files](https://loci.wisc.edu/sites/default/files/2017-08/CurveAlign%20V4.0%20Beta%20sourcecode%20for%20August%2031%202017%20release.zip)
 
-Testing images
+[Test images](https://loci.wisc.edu/sites/default/files/2017-08/CurveAlign_v4.0Beta_TestImages.zip)
 
-Manual and tutorials
+[Manual and tutorials](https://loci.wisc.edu/sites/default/files/2017-08/Manual%20%20for%20%20CurveAlign%20V4.0%20Beta%20August%202017.pdf)
 
 Installation
 
 ·         Matlab standalone APP: See the manual included in the package above
 
-·         MATLAB source code version:Download and unzip the Matlab m-files above. Then go to curvelet.org and register to sign a licensing agreement and download the CurveLab 2.1.2 MATLAB package. Place the folder "CurveLab-2.1.2" into the CurveAlign folder. With MATLAB's Current Folder set to the CurveAlign folder, enter "CurveAlign" at the command prompt to launch the GUI.
+·         MATLAB source code version:Download and unzip the Matlab m-files above. Then go to [curvelet.org](http://curvelet.org/index.html) and register to sign a licensing agreement and download the CurveLab 2.1.2 MATLAB package. Place the folder "CurveLab-2.1.2" into the CurveAlign folder. With MATLAB's Current Folder set to the CurveAlign folder, enter "CurveAlign" at the command prompt to launch the GUI.
 
- Source Code: latest code at Github
+ Source Code: [latest code at Github](https://github.com/uw-loci/curvelets/)
 
- Older Versions: CurveAlign version 3.0, version 2.3
+ Older Versions: [CurveAlign version 3.0](https://loci.wisc.edu/software/curvealignV3.0Beta2), [CurveAlign version 2.3](https://loci.wisc.edu/software/curvealignV2.3)
 
-Website: Curvelet Transform
+Website: [Curvelet Transform](http://curvelet.org/)
 
  References
 
