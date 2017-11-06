@@ -12,12 +12,17 @@ The purpose of CT-FIRE is to allow users to automatically extract collagen fiber
 
 Key Features:
 
-    Emphasis is on collagen fiber analysis but can be used to analyze any fiber structure
-    Work with any image using Bio-Formats conversion in FIJI or direct MATLAB import
-     Analysis of many types of microscopy data including Second Harmonic, Multiphoton and histology stains.
-    Measure individual fiber parameters-angle, length, straightness, and width
-    Analyze correlation of different parameters to each other
-    Output all properties for analysis in third party quantitative packages.
+Emphasis is on collagen fiber analysis but can be used to analyze any fiber structure.
+
+Work with any image using Bio-Formats conversion in FIJI or direct MATLAB import.
+
+Analysis of many types of microscopy data including Second Harmonic, Multiphoton and histology stains.
+
+Measure individual fiber parameters-angle, length, straightness, and width.
+
+Analyze correlation of different parameters to each other.
+
+Output all properties for analysis in third party quantitative packages.
 
 Major updates
 
@@ -49,30 +54,33 @@ Difference between MAC and Windows: ‘xlswrite’ function is used in Windows v
 
  
 
-Main Developers: 
-Yuming Liu (primary contact and lead developer, Feb 2012-)
+Main Developers:
+ 
+[Yuming Liu](http://loci.wisc.edu/people/yuming-liu) (primary contact and lead developer, Feb 2012-)
 
-Adib Keikhosravi (current graduate student developer, Aug 2014-)
+[Adib Keikhosravi](http://loci.wisc.edu/people/adib-keikhosravi) (current graduate student developer, Aug 2014-)
 
-Guneet Singh Mehta (current graduate student developer, Jun 2014-)
+[Guneet Singh Mehta](http://loci.wisc.edu/people/guneet-singh-mehta) (current graduate student developer, Jun 2014-)
 
-Jeremy Bredfeldt (former LOCI PhD student, Feb 2012-  Jul 2014)
+[Jeremy Bredfeldt](http://loci.wisc.edu/people/jeremy-bredfeldt) (former LOCI PhD student, Feb 2012-  Jul 2014)
 
-Carolyn Pehlke (former LOCI PhD student, Feb 2012- May 2012)
+[Carolyn Pehlke](http://loci.wisc.edu/people/carolyn-pehlke) (former LOCI PhD student, Feb 2012- May 2012)
 
-Prashant Mittal, former undergraduate student from IITJ (India), had contribution on testing and debugging, Aug 2014-May 2015
+[Prashant Mittal](prashantee@iitj.ac.in) (former undergraduate student from IITJ (India), had contribution on testing and debugging, Aug 2014-May 2015)
+
 Download
-Standalone application for Windows 64-bit
-Standalone application for Mac OS
-ctFIRE Matlab codes and documents
+[Standalone application for Windows 64-bit](http://loci.wisc.edu/sites/default/files/software/ctFIRE_V1.3_Beta2_WIN64.zip)
+[Standalone application for Mac OS](http://loci.wisc.edu/files/loci/software/ctFIRE_V1.3_Beta2_MAC.app__0.zip)
+[CT-FIRE Matlab codes and documents](http://loci.wisc.edu/files/loci/software/ctFIRE_V1.3_Beta2_matlabcode_1.zip)
+
 Instructions
 
-Please download the User's Manual for details and pay attention to the "Tips"  in the last section. 
+Please download the [User's Manual](http://loci.wisc.edu/files/loci/software/CT-FIRE%20V1.3%20Beta2%20Users%20Manual_0.pdf) for details and pay attention to the "Tips"  in the last section. 
 
 Installation and Usage: 
 Standalone Application for Windows:
 
-1. Download and install Matlab Compiler Runtime(MCR)  MCR 7.17 2012a  for Windows 64-bit.
+1. Download and install Matlab Compiler Runtime(MCR)  [MCR 7.17 2012a](http://www.mathworks.com/products/compiler/mcr/) for Windows 64-bit.
 
 2. Download and run the binary file CT-FIRE
 Standalone Application for Mac OS:
@@ -87,7 +95,7 @@ If you do have it, note the directory where Java SE 6 is located. e.g. /Library/
 
 If you don't have it, install it from http://support.apple.com/kb/DL1572 then run the above command again to find the Java 6 SE directory.
 
-2. Download and install the MATLAB Compiler Runtime (MCR) MCR 7.17 2012a for Mac.
+2. Download and install the MATLAB Compiler Runtime (MCR) [MCR 7.17 2012a](http://www.mathworks.com/products/compiler/mcr/) for Mac.
 
 NOTE: If you did not have Java SE 6 installed by default in step 1 you will need to manually install the MCR:
 
@@ -106,18 +114,18 @@ MATLAB version:
 
 Download CT-FIRE matlab code package and unzip it into the default folder 'ctFIRE' . Then
 
-(1) Go to curvelet.org and register to sign a licensing agreement and download the CurveLab 2.1.2 MATLAB package and unzip it;
+(1) Go to [curvelet.org](http://curvelet.org/index.html) and register to sign a licensing agreement and download the CurveLab 2.1.2 MATLAB package and unzip it;
 
-(2) Download FIRE (FIbeR Extraction) software; and
+(2) Download [FIRE (FIbeR Extraction)](http://www.andyste.in/software) software; and
 
 (3) Place the three unzipped default folders i.e. ctFIRE, CurveLab-2.1.2 and FIRE into the same folder. With MATLAB's Current Folder set to the ctFIRE folder, enter "ctFIRE" at the command prompt to launch the GUI.
 Usage: 
 
-Download the User's Manual for full operating instructions
+Download the [User's Manual](http://loci.wisc.edu/files/loci/software/CT-FIRE%20V1.3%20Beta2%20Users%20Manual_0.pdf) for full operating instructions
 
-Download default parameters  (optional)
+Download [default parameters](http://loci.wisc.edu/files/loci/software/ctFIRE.default.parameters.zip)  (optional)
 
-Download test images used in the Manual (optional)
+Download [test images](http://loci.wisc.edu/files/loci/software/CTFIRE_1.3_testimages.zip) used in the Manual (optional)
 Tips:
 
 1) For the images in batch-mode processing, or slices in a stack, the images or slices can be normalized to have the similar dynamic range.
@@ -144,9 +152,10 @@ More Information
 
 Source Code: 
 
-ctFIRE
+[CT-FIRE](https://github.com/uw-loci/curvelets/tree/master/ctFIRE)
 
 Website: 
 
-ctFIRE
+[LOCI CT-FIRE](http://loci.wisc.edu/software/ctFIRE)
+
 Language: Matlab
