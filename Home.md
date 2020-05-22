@@ -7,13 +7,15 @@ Based on these two tools mentioned above, we have been developing a comprehensiv
 
 # Overview
 * Release Notes
+    * [CurveAlign Release Notes](https://github.com/uw-loci/curvelets/wiki/Release-Notes-(CurveAlign))
+    * [CT-FIRE Release Notes](https://github.com/uw-loci/curvelets/wiki/Realease-Notes-(CTF))
 * Downloads and Installation
-    * CurveAlign Installation
-    * CT-FIRE Installation
+    * [CurveAlign Installation](https://github.com/uw-loci/curvelets/wiki/Downloads-and-Installation-(CurveAlign))
+    * [CT-FIRE Installation](https://github.com/uw-loci/curvelets/wiki/Downloads-and-Installation-(CTF))
 * Tutorials
 * Frequently Asked Questions (FAQ)
-    * FAQ about CurveAlign
-    * FAQ about CT-FIRE 
+    * [FAQ about CurveAlign](https://github.com/uw-loci/curvelets/wiki/FAQ-(CurveAlign))
+    * [FAQ about CT-FIRE](https://github.com/uw-loci/curvelets/wiki/FAQ-(CTF)) 
 * References
 1. Bredfeldt, J.S., Liu, Y., Conklin, M.W., Keely, P.J., Mackie, T.R., and Eliceiri, K.W. (2014). Automated quantification of aligned collagen for human breast carcinoma prognosis. J Pathol Inform 5. (Add individual fiber based feature generation   in CurveAlign) 
 1. Bredfeldt, J.S., Liu, Y., Pehlke, C.A., Conklin, M.W., Szulczewski, J.M., Inman, D.R., Keely, P.J., Nowak, R.D., Mackie, T.R., and Eliceiri, K.W. (2014). Computational segmentation of collagen fibers from second-harmonic generation images of breast cancer. Journal of Biomedical Optics 19, 016007–016007. (Method of individual fiber extraction using CT-FIRE)
