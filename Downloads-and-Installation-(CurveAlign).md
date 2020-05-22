@@ -16,7 +16,7 @@
 2. Unzip the downloaded package and then right click the CurveAlign APP to launch CurveAlign as follows:
 Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->MacOS---->applauncher (right-click and choose open).
 3. After 1 and 2, the main control graphical user interface will pop up.
-## MATLAB source code version:
+## MATLAB source code version
 1. Download and unzip the Matlab m-files above. 
 1. Go to curvelet.org and register to sign a licensing agreement and download the CurveLab 2.1.2 MATLAB package. 
 1. Put the subfolder "fdct_wrapping_matlab" under the folder "CurveLab-2.1.2" to the CurveAlign folder, and add it to the MATLAB path. 
