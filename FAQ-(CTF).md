@@ -16,9 +16,8 @@ There are mainly three limitations to be concerned about: 1) It has difficulty t
 ## Q8: CT-FIRE will not run due to a Windows DLL error pop-up, what now?
 To solve this error and allow CT-FIRE to run, please make a copy of the “tbb.dll” file from the default MCR directory (C:\Program Files\MATLAB\R2013b\bin\win64\tbb.dll) and put it in the same directory as the APP file. This is due to a path conflict with the Threading Building Block libraries for managing multicore processing.
 For more details see:
-https://www.mathworks.com/matlabcentral/answers/115024-errors-in-making-standalone-program-using-matlab-2013b?requestedDomain=www.mathworks.com
-And,
-https://www.threadingbuildingblocks.org/
+ https://www.mathworks.com/matlabcentral/answers/115024-errors-in-making-standalone-program-using-matlab-2013b?requestedDomain=www.mathworks.com
+ https://www.threadingbuildingblocks.org/
 ## Q9: I use CT-FIRE on several platforms, there are some feature inconsistencies. Why?
 While we attempt to have a unified release of CT-FIRE for all supported platforms, we noticed that 1) there are some differences in installation as mentioned in the manual or the primary website; 2) the graphical user interfaces across different OS systems are not identical.
 ## Q10: What if I have a question or comment about CT-FIRE or want to request a new feature?
