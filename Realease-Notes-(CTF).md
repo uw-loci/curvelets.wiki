@@ -1,4 +1,4 @@
-# Release notes of CT-FIRE:
+# Release notes of CT-FIRE
 ## CT-FIRE V2.0 Beta (November 2016 first test version, December 2017 formal version):
 1.	Add parallel computing for the fiber extraction of multiple images or image stack(s).
 2.	Add the ROI manager for defining the region of interest in an image.
