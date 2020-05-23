@@ -1,6 +1,6 @@
 # Downloads of CurveAlign
 * CurveAlign 5.0 standalone package (Windows 64-bit, Mac 64-bit)
-* CurveAlign 4.0 standalone package (Windows 64-bit, Mac 64-bit)
+* CurveAlign 4.0 standalone package ([Windows 64-bit](https://github.com/uw-loci/curvelets/releases/download/4.0/CurveAlign.V4.0.Beta.Windows64_MatlabMCR2014bPackage.zip), [Mac 64-bit](https://github.com/uw-loci/curvelets/releases/download/4.0/CurveAlign.V4.0.Beta.Mac10.12.6_MatlabMCR2014bPackage.zip))
 * CurveAlign 5.0 source code 
 * CurveAlign 4.0 source code
 
