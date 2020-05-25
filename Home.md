@@ -1,4 +1,4 @@
-The curvelets repository includes two separate but linked open-source, MATLAB-based software tools named CurveAlign (CA) and CT-FIRE(CTF) for curvelet transform (CT) based fibrillar collagen quantification. These tools have been continuously developed in Eliceiri Lab at University of Wisconsin-Madison over the past ten years.
+The [curvelets repository](https://github.com/uw-loci/curvelets) includes two separate but linked open-source, MATLAB-based software tools named CurveAlign (CA) and CT-FIRE(CTF) for curvelet transform (CT) based fibrillar collagen quantification. These tools have been continuously developed in Eliceiri Lab at University of Wisconsin-Madison over the past ten years.
 
 # [Introduction](https://github.com/uw-loci/curvelets/wiki/Introduction)
 # Overview
