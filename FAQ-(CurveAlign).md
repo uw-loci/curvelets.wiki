@@ -2,8 +2,8 @@
 ## Q1: What is the difference between CT-FIRE and CurveAlign?
 These two programs were developed with complementary but slightly different main goals. CurveAlign was developed first and had the main goal of quantifying all fiber angles within a region of interest relative to a user defined boundary be it a straight line or a tumor boundary. As our research grew in investigating the role of collagen in cancer progression and invasion we wanted to investigate how individual fiber parameters could influence cancer and other diseases. Out of this need came the development of CT-FIRE to analyze individual fiber metrics such as length, width, angle, and curvature. Besides the relative angle quantification with respect to the boundary, the current version of CurveAlign can be used to extract other collagen fiber features, such as localized fiber density, fiber alignment, and the spatial relationship between fiber and the associated boundary. In addition, the extracted individual fibers extracted by CT-FIRE can be imported into the CurveAlign for additional feature extraction mentioned above. We have plans to integrate these programs further. **For now, CurveAlign should be used for bulk assessment of collagen features including alignment/density and CT-FIRE for individual fiber quantification.**
 ## Q2: How do I use CurveAlign?
-The manual including a number of tutorials is a good start point for learning the basics of CT-FIRE.
-## Q3: How do I manually draw boundary in CurveAlign V4.0?
+The manual including a number of tutorials is a good start point for learning the basics of CurveAlign.
+## Q3: How do I manually draw a boundary in CurveAlign V4.0?
 From CurveAign Version 4.0 on, there is a separate button named "BD Creation" to launch the functions to manually or automatically create the boundary. tiff boundary is commonly used as the "Boundary Method" in CurveAlign V4.0. The steps to manually create the tiff boundary file are briefly listed below:
 1. Load one or multiple images into CurveAlign ;
 1. Choose the image to work on if multiple images are loaded;
