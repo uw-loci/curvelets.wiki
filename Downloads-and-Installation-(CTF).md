@@ -27,6 +27,6 @@ Please Note: These installation instructions assume a general working knowledge 
 ## MATLAB source code Version
 1.	Create or choose an existing folder to contain the required packages. (i.e. CT-FIRE)
 2.	Download the CT-FIRE MATLAB code package and decompress (unzip) it into the default folder ‘ctFIRE’ as a subfolder of the one from step 1.
-3.	Browse to curvelet.org, register for an account to sign a licensing agreement, and download the CurveLab 2.1.2 MATLAB package and decompress (unzip) it into the same working folder from step 1.
-4.	Download FIRE (FIbeR Extraction) software package from Andrew Stein’s Website and decompress (unzip) it into the same working folder from step 1.
+3.	Browse to curvelet.org, register for an account to sign a licensing agreement, and download the CurveLab 2.1.2 MATLAB package.
+4.      Decompress (unzip) the CurveLab-2.1.2 package and put the subfolder "fdct_wrapping_matlab" under the folder "CurveLab-2.1.2" to the CurveAlign folder and add it to the MATLAB path.
 5.	In MATLAB, set the Current Folder to ctFIRE (inside the working folder setup in step 1, which also now contains CurveLab-2.1.2 and FIRE.)  Then enter “ctFIRE” at the command prompt to launch the CT-FIRE software window, note that the command is caps sensitive.
