@@ -1,5 +1,5 @@
 # Downloads and Installation Instructions for CT-FIRE(CTF)
-## Downloads
+##[Downloads](https://github.com/uw-loci/curvelets/releases)
 * CT-FIRE 3.0 standalone package (Windows 64-bit, Mac 64-bit)
 * CT-FIRE 2.0 standalone package (Windows 64-bit, Mac 64-bit)
 * CT-FIRE 3.0 source code
