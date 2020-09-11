@@ -1,4 +1,5 @@
 # Frequently Asked Questions about CT-FIRE(CTF)
+
 ## Q1: What is the difference between CT-FIRE and CurveAlign?
 These two programs were developed with complementary but different main goals. CurveAlign was developed first and had the main goal of quantifying all fiber angles within a region of interest relative to a user defined boundary be it a straight line or a tumor boundary. As our research grew in investigating the role of collagen in cancer progression and invasion we wanted to investigate how individual fiber parameters could influence cancer and other diseases. Out of this need came the development of CT-FIRE to analyze individual fiber metrics such as length, width, angle, and curvature. Besides the relative angle quantification with respect to the boundary, the current version of CurveAlign can be used to extract other collagen fiber features, such as localized fiber density, fiber alignment, and the spatial relationship between fiber and the associated boundary. In addition, the extracted individual fibers extracted by CT-FIRE can be imported into the CurveAlign for additional feature extraction mentioned above. We have future plans to integrate these programs further. _**For now, CurveAlign should be used for bulk assessment of collagen features including alignment/density and CT-FIRE for individual fiber quantification.**_
 ## Q2: How do I use CT-FIRE?
@@ -26,3 +27,15 @@ If you have CT-FIRE specific issues, please contact our lead developer Yuming Li
 If you are a developer and want to help volunteer to help develop the project, please check out the CT-FIRE GitHub page.
 ## Q12: How long does it take to launch the standalone app?
 It largely depends on the system configuration. It usually takes a little longer, e.g. a couple of minutes, if the app is run for the first time in a computer.
+## Q13: Mac users: How to allow the system to launch an app by unidentified developers.
+Open Terminal and enter the following code to get your Anywhere option:
+sudo spctl --master-disable
+Your Security & Privacy setting then should be like this:
+<image.png>
+To get rid of the Anywhere option, you'll need to go to Terminal again, and this time type:
+sudo spctl --master-enable
+
+## Q14 Mac user: how to launch the app?
+Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->MacOS---->applauncher (right-click and choose open).
+
+
