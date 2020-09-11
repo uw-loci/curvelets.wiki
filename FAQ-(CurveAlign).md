@@ -25,7 +25,7 @@ Your Security & Privacy setting then should be like this:
 <image.png>
 To get rid of the Anywhere option, you'll need to go to Terminal again, and this time type:
 sudo spctl --master-enable
-
-
+## Q7 Mac users: how to launch the app?
+Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->MacOS---->applauncher (right-click and choose open).
 
 
