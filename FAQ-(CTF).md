@@ -34,7 +34,7 @@ sudo spctl --master-disable
 To get rid of the Anywhere option, you'll need to go to Terminal again, and this time type:
 sudo spctl --master-enable
 
-Refer to the following link for more details: 
+Refer to the following links for more details: 
 
 https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac 
 
