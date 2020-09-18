@@ -18,12 +18,18 @@ From CurveAign Version 4.0 on, there is a separate button named "BD Creation" to
 1. Alignment is defined as the mean resultant vector length in circular statistics, ranging from 0 to 1, where 1 means all fibers are aligned in one direction while smaller values mean fibers are less aligned. It is called normalized vector sum of orientation vectors. Actually, it is the length of the sum of orientation vectors divided by the number of angles. To be noted, alignment calculation is based on absolute angles mentioned in (2). 
 ## Q5: How long does it take to launch the standalone app?
 It largely depends on the system configuration. It usually takes a little longer, e.g. a couple of minutes, if the app is run for the first time in a computer.  
-## Q6: Mac users: How to allow the system to launch an app by unidentified developers?
+## Q6: Mac users: How to allow the system to launch a Mac app from an unidentified developer?
 Open Terminal and enter the following code to get your Anywhere option:
 sudo spctl --master-disable
 
 To get rid of the Anywhere option, you'll need to go to Terminal again, and this time type:
 sudo spctl --master-enable
+
+Refer to the following links for more details: 
+
+https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac 
+
+https://www.macworld.co.uk/how-to/mac-software/mac-app-unidentified-developer-3669596/
 ## Q7 Mac users: how to launch the app?
 Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->MacOS---->applauncher (right-click and choose open).
 
