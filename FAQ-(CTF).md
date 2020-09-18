@@ -27,13 +27,18 @@ If you have CT-FIRE specific issues, please contact our lead developer Yuming Li
 If you are a developer and want to help volunteer to help develop the project, please check out the CT-FIRE GitHub page.
 ## Q12: How long does it take to launch the standalone app?
 It largely depends on the system configuration. It usually takes a little longer, e.g. a couple of minutes, if the app is run for the first time in a computer.
-## Q13: Mac users: How to allow the system to launch an app by unidentified developers?
+## Q13: Mac users: How to allow the system to launch a Mac app from an unidentified developer?
 Open Terminal and enter the following code to get your Anywhere option:
 sudo spctl --master-disable
-Your Security & Privacy setting then should be like this:
-<image.png>
+
 To get rid of the Anywhere option, you'll need to go to Terminal again, and this time type:
 sudo spctl --master-enable
+
+Refer to the following link for more details: 
+
+https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac 
+
+https://www.macworld.co.uk/how-to/mac-software/mac-app-unidentified-developer-3669596/
 
 ## Q14 Mac users: how to launch the app?
 Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->MacOS---->applauncher (right-click and choose open).
