@@ -21,8 +21,6 @@ It largely depends on the system configuration. It usually takes a little longer
 ## Q6: Mac users: How to allow the system to launch an app by unidentified developers?
 Open Terminal and enter the following code to get your Anywhere option:
 sudo spctl --master-disable
-Your Security & Privacy setting then should be like this:
-<image.png>
 To get rid of the Anywhere option, you'll need to go to Terminal again, and this time type:
 sudo spctl --master-enable
 ## Q7 Mac users: how to launch the app?
