@@ -17,7 +17,7 @@ Please Note: The MCR is compiled with Mac OS X El Capitan, version 10.11.6, and 
 3.	To launch the CT-FIRE APP
  Right click the APP (ctrl -click) —–>Show Package Contents —-> Contents—->MacOS—->applauncher (right-click and choose open)
 ### Linux Standalone
-1.	Install MATLAB Compiler Runtime (MCR) software version R2014b MCR(for CTF2.0) for Linux-64 bit systems. The MCR can be freely downloaded from the Mathworks, Inc.: Linux MCR 2014b. Please refer to the Mathworks Website for more detailed installation instructions and troubleshooting.
+1.	Install MATLAB Compiler Runtime (MCR) software version R2014b MCR(for CTF2.0) for Linux-64 bit systems. The MCR can be freely downloaded from the Mathworks, Inc.: [Linux MCR 2014b](https://ssd.mathworks.com/supportfiles/downloads/R2014b/deployment_files/R2014b/installers/glnxa64/MCR_R2014b_glnxa64_installer.zip). Please refer to the Mathworks Website for more detailed installation instructions and troubleshooting.
 2.	Download the Linux standalone package to a location of user’s choice.
 3.	Decompress(unzip) the above package to a working directory of user’s choice .
 4.	Edit the shell script file runCTF.sh and edit the path “/YOUR MCR PATH HERE” on line 9 with the location of your MCR installation.  Usually, something like “/user/local/MATLAB/MATLAB_Compiler_Runtime/v84” (default MCR path for Ubuntu 16.04 LTS install).
