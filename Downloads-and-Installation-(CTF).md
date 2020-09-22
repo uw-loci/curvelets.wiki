@@ -7,11 +7,11 @@
 
 ## Installation Instructions
 ### Windows 64-bit Standalone
-1.	Install MATLAB Compiler Runtime (MCR) software version R2014b (for CTF2.0) MCR for Windows-64 bit systems.  The MCR package can be freely downloaded from the Mathworks, Inc.: Windows64 MCR 2014b.  Please refer to the Mathworks Website for more detailed installation instructions and troubleshooting.
+1.	Install MATLAB Compiler Runtime (MCR) software version R2014b (for CTF2.0) MCR for Windows-64 bit systems.  The MCR package can be freely downloaded from the Mathworks, Inc.: [Windows64 MCR 2014b](https://ssd.mathworks.com/supportfiles/downloads/R2014b/deployment_files/R2014b/installers/win64/MCR_R2014b_win64_installer.exe).  Please refer to the Mathworks Website for more detailed installation instructions and troubleshooting.
 2.	Download the Windows Standalone application package to a location of user’s choice, and decompress (unzip) it.
 3.	To run CT-FIRE double click on the application to launch CT-FIRE.
 ### Mac 64-bit Standalone
-1.	Install MATLAB Compiler Runtime (MCR) software version R2014b (for CTF2.0) MCR for Mac-64 bit systems.  The MCR can be freely downloaded from the Mathworks, Inc.: MAC MCR 2014b.  Please refer to the Mathworks Website for more detailed installation instructions and troubleshooting.
+1.	Install MATLAB Compiler Runtime (MCR) software version R2014b (for CTF2.0) MCR for Mac-64 bit systems.  The MCR can be freely downloaded from the Mathworks, Inc.: [MAC MCR 2014b](https://ssd.mathworks.com/supportfiles/downloads/R2014b/deployment_files/R2014b/installers/maci64/MCR_R2014b_maci64_installer.zip).  Please refer to the Mathworks Website for more detailed installation instructions and troubleshooting.
 Please Note: The MCR is compiled with Mac OS X El Capitan, version 10.11.6, and should be compatible with older versions. However, Please see the notices from MathWorks.com for newer macOS versions Here.
 2.	Download the Mac Standalone application package to a location of user’s choice, and decompress (unzip) it.
 3.	To launch the CT-FIRE APP
