@@ -37,13 +37,13 @@ Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->M
 1. Read our protocol paper carefully to choose the fiber analysis mode that is suitable to your images. Each mode may have its pros and cons.
 1. Make sure most representative fibers/patterns are tracked. You should pick up as many collagen signals as possible , but as little background noises as possible. If you miss many fibers or pick up background noises, you definitely need to adjust the parameters or choose a different analysis mode. As indicated in our protocol, for the curvelets (or CT) mode, when the collagen intensity has a big variation within the image, the dimmer fibers would be missed out, you may have to choose a smaller ROI where collagen intensity has an even distribution or choose individual fiber extraction mode (CT-FIRE) to track the fibers.
 1. For the curvelets analysis mode , besides the visual inspection (I would choose the parameter that yields more fibers and fewer noises), as a rule of thumb, when you get a good value of the fraction of the remaining coefficients, increasing the value would have little impact on the results (orientation and alignment). 
-1. For the curvelets analysis mode, to analyze fibers at a different scale or group orientations within a different radius other than the default, the user can update the parameters in "Advanced Options" window (after opening an image, click the "Advanced" button to launch this)
+1. For the curvelets analysis mode, to analyze fibers at a different scale or group orientations within a different radius other than the default, the user can update the parameters in "Advanced Options" window (after opening an image, click the "Advanced" button to launch this).
 
 ## Q9 Can this tool work for stained bright-field images?
 This tool usually analyzes images with "pure" line-like structures. For stained images, a pre-processing step such as color deconvolution or shape based filtering are needed to first segment the line-like regions.
 
 ## 10  Is there a preferred image size or resolution?
- For CurveAlign alignment analysis on default mode (CT-mode), the image size is better not larger than 1024 pixels x 1024 pixels. I would suggestion using a smaller region (but not smaller than 128x128) so that all the fibers of interest are among the brightest regions.
+ For CurveAlign alignment analysis on default mode (CT-mode), the image size is better not larger than 1024 pixels x 1024 pixels. Using a smaller region (but not smaller than 128x128) are preferred so that all the fibers of interest are among the brightest regions.
 For the image resolution, as a rule of thumb, the user should recognize the individual fibers by eyes.
 
       
