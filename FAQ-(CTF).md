@@ -50,3 +50,7 @@ Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->M
 ## Q15 How to validate the use of CT-FIRE/CurveAlign?
 The users can follow the tutorials or protocols to test and choose a tool that best meets their needs. The validation of the usage or the accuracy of a tool usually relies on visual inspection, cross-validation by other tools developed based on different mythologies, comparing the results with those from manual or semi-automatic measurements, or analyzing computationally generated fiber images with known fiber metrics. For regular daily use, visual inspection if available is the most practical strategy.
 
+## Q16 How to combine the CT-FIRE results from multiple images?
+
+Once the CT-FIRE analysis is done for all the images, the individual fiber information can be combined directly or after run a "[CurveAlign](https://github.com/uw-loci/curvelets/wiki/Downloads-and-Installation-(CurveAlign))" feature extraction. Detailed guide can be seen [here](https://github.com/uw-loci/curvelets/blob/master/Doc/Options%20of%20combining%20the%20features%20based%20on%20individual%20fiber%20information.docx). 
+
