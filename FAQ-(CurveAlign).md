@@ -31,7 +31,8 @@ https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-dev
 
 https://www.macworld.co.uk/how-to/mac-software/mac-app-unidentified-developer-3669596/
 ## Q7 Mac users: how to launch the app?
-Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->MacOS---->applauncher (right-click and choose open).
+Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->MacOS---->applauncher (right-click and choose open). It will save the path to the last opened image to a .mat file named "currentP_CA.mat" in the user's' folder at "/Users/account Name" for later use. If  the .mat file is corrupted or the image path saved in this file is not readable anymore, the user might need to delete this file to restore the normal use. Typical error messages include: 1) Error using matlab.ui.internal.dialog.FileSystemChooser/PathParser (line 87)
+Invalid directory to operate on. 2) Error using save Unable to write file currentP_CA.mat: permission denied.
 
 ## Q8 How to choose a proper fiber analysis mode? In Curvelets (or CT) fiber mode, how do I know I have a good value of the parameter (the fraction of the remaining coefficients)?   
 1. Read our protocol paper carefully to choose the fiber analysis mode that is suitable to your images. Each mode may have its pros and cons.
