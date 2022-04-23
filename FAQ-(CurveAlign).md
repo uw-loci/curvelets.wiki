@@ -43,8 +43,11 @@ Invalid directory to operate on. 2) Error using save Unable to write file curren
 ## Q9 Can this tool work for stained bright-field images?
 This tool usually analyzes images with "pure" line-like structures. For stained images, a pre-processing step such as color deconvolution or shape based filtering are needed to first segment the line-like regions.
 
-## 10  Is there a preferred image size or resolution?
+## Q10  Is there a preferred image size or resolution?
  For CurveAlign alignment analysis on default mode (CT-mode), the image size is better not larger than 1024 pixels x 1024 pixels. Using a smaller region (but not smaller than 128x128) are preferred so that all the fibers of interest are among the brightest regions.
 For the image resolution, as a rule of thumb, the user should recognize the individual fibers by eyes.
+
+## Q11 Can CurveAlign measure density?
+There are mainly two kinds of density measurement: 1) In the main program, the density is calculated as the number of features(eg fibers, fiber segments or curvelets) within eg an ROI, or regions surrounding a feature; 2) In the "Density Estimation "module in the ROI manager, the density is calculated as the number of pixels whose intensity is above the background threshold in the user specified region(s).
 
       
