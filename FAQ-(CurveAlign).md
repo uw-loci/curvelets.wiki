@@ -48,6 +48,6 @@ This tool usually analyzes images with "pure" line-like structures. For stained 
 For the image resolution, as a rule of thumb, the user should recognize the individual fibers by eyes.
 
 ## Q11 Can CurveAlign measure density?
-There are mainly two kinds of density measurement: 1) In the main program, the density is calculated as the number of features(eg fibers, fiber segments or curvelets) within eg an ROI, or regions surrounding a feature; 2) In the "Density Estimation "module in the ROI manager, the density is calculated as the number of pixels whose intensity is above the background threshold in the user specified region(s).
+There are 3 kinds of density measurement: 1) In the main program, the density is calculated as the number of objects(eg fibers, fiber segments, or curvelets) within an ROI or an image; 2) The main program also calculates the density with respect to each object: 2a-box density, e.g. "box density 32" is defined as the number of objects within a square whose center is the center of each specified object(eg fiber) with a distance of 32 pixels to each side; 2b-distance based density, e.g 'dist to nearest 4' is defined as the average distance (in pixels) of the object(eg fiber) to its nearest 4 objects(eg fibers); 3) In the "Density Estimation "module in the ROI manager, the density is calculated as the number of pixels whose intensity is above the background threshold within the user-specified region(s).
 
       
