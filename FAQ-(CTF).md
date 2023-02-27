@@ -16,7 +16,7 @@ Appendix A of this paper: https://github.com/uw-loci/curvelets/blob/master/FIRE/
 Parameters file: https://github.com/uw-loci/curvelets/blob/master/ctFIRE/param_FIREdef.m
 
 ## Q4: Can I export the coordinates of the points that form a fiber or create other measurements besides the default output ?
-Yes, but a separate Matlab script is needed to find the coordinates of the extracted fibers. The coordinates of fiber are saved in the “.mat” file under the “ctFIREout” folder. Specifically, after the .mat file is loaded into Matlab, in the structure variable “data”, we mainly use the following fiber network output:  
+Yes, but a customized Matlab script is needed to post-process a .mat file associated with each image under the “ctFIREout” folder. Currently,in the structure variable “data” included in the .mat file, we mainly use the following fiber network information:  
 data.Xa-all the coordinates of representative points of the extracted fibers  
 data.Fa- index of the points  [in data.Xa] associated with each extracted fiber  
 data.Ra-the distance from  fiber center to the background  
