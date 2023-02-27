@@ -13,6 +13,7 @@ Liu, Y., Keikhosravi, A., Mehta, G.S., Drifka, C.R., and Eliceiri, K.W. (2017). 
 
 For all other parameters, refer to the following two resources:
 Appendix A of this paper: https://github.com/uw-loci/curvelets/blob/master/FIRE/documentation/Stein08_FIRE.pdf
+
 parameters file: https://github.com/uw-loci/curvelets/blob/master/ctFIRE/param_FIREdef.m
 
 ## Q4: Can I export the coordinates of the points that form a fiber or create other measurements besides the default output ?
