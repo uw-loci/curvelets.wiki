@@ -11,24 +11,20 @@ A default parameters setting is provided in the tool that usually works for most
 Besides directly processing region of interest (ROI) image of small size (128x128 or smaller ), you may first analyze the full size image with a larger field of view, then annotate the smaller ROIs with "ROI manager" module and do corresponding ROI analysis, which might improve the accuracy of fiber tracking around the ROI edges. More details you may refer to our manual. In addition,  the following protocol might also help your analysis:
 Liu, Y., Keikhosravi, A., Mehta, G.S., Drifka, C.R., and Eliceiri, K.W. (2017). Methods for quantifying fibrillar collagen alignment. In Fibrosis, (Springer), pp. 429–451.
 
-For all other parameters, refer to the following two resources:
-
-Appendix A of this paper: https://github.com/uw-loci/curvelets/blob/master/FIRE/documentation/Stein08_FIRE.pdf
-
+For all other parameters, refer to the following two resources:  
+Appendix A of this paper: https://github.com/uw-loci/curvelets/blob/master/FIRE/documentation/Stein08_FIRE.pdf  
 parameters file: https://github.com/uw-loci/curvelets/blob/master/ctFIRE/param_FIREdef.m
 
 ## Q4: Can I export the coordinates of the points that form a fiber or create other measurements besides the default output ?
-Yes, but a separate Matlab script is needed to find the coordinates of the extracted fibers. The coordinates of fiber are saved in the “.mat” file under the “ctFIREout” folder. Specifically, after the .mat file is loaded into Matlab, in the structure variable “data”, we mainly use the following fiber network output: 
-data.Xa-all the coordinates of representative points of the extracted fibers
-data.Fa- index of the points  [in data.Xa] associated with each extracted fiber
-data.Ra-the distance from  fiber center to the background
-data. M.L-length of each extracted fiber
-data.M.angle_xy- fiber angle in the XY plane
-
-For other fiber network descriptors, refer to: 
-https://github.com/uw-loci/curvelets/blob/master/ctFIRE/fire_2D_ang1.m 
-
-For other measurements, refer to :
+Yes, but a separate Matlab script is needed to find the coordinates of the extracted fibers. The coordinates of fiber are saved in the “.mat” file under the “ctFIREout” folder. Specifically, after the .mat file is loaded into Matlab, in the structure variable “data”, we mainly use the following fiber network output:  
+data.Xa-all the coordinates of representative points of the extracted fibers  
+data.Fa- index of the points  [in data.Xa] associated with each extracted fiber  
+data.Ra-the distance from  fiber center to the background  
+data. M.L-length of each extracted fiber  
+data.M.angle_xy- fiber angle in the XY plane  
+For other fiber network descriptors, refer to:  
+https://github.com/uw-loci/curvelets/blob/master/ctFIRE/fire_2D_ang1.m  
+For other measurements, refer to :  
 https://github.com/uw-loci/curvelets/blob/master/FIRE/measure/network_stat.m
 
 ## Q5: is there a requirement for the image format?
