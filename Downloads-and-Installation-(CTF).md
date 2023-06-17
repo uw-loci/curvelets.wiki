@@ -25,7 +25,7 @@ Please Note: The MCR is compiled with Mac OS X El Capitan, version 10.11.6, and 
 6.	To run CT-FIRE open a terminal and set the working directory to the location of ctFIRE executable (same as step 2) and run “sh runCTF.sh” to start the standalone application.
 Please Note: These installation instructions assume a general working knowledge of Linux type systems.  This version was built and tested with Ubuntu 16.04 LTS. Bio-Linux 8 (Ubuntu 14.04 LTS), and Scientific Linux 7.0 (Red Hat Enterprise Linux) were also tested. Further testing on other distributions is pending.
 ## MATLAB source code Version
-1.	Download the MATLAB source code package([CT-FIRE 3.0](https://github.com/uw-loci/curvelets/releases/download/5.0/CurveletsSourceCode_CurveAlign5.0_CT-FIRE3.0.zip) and decompress (unzip) it.
+1.	Download the MATLAB source code package([CT-FIRE 3.0](https://github.com/uw-loci/curvelets/releases/download/5.0/CurveletsSourceCode_CurveAlign5.0_CT-FIRE3.0.zip)) and decompress (unzip) it.
 2.	Browse to [CurveLab website](http://curvelet.org/download-secure.php?file=CurveLab-2.1.2.tar.gz) to register for an account to sign a licensing agreement, and download the CurveLab 2.1.2 MATLAB package.
 3.      Decompress (unzip) the CurveLab-2.1.2 package to the CT-FIRE source code folder (contains subfolder './CurveLab-2.1.2/fdct_wrapping_matlab')  
 4.	In MATLAB, go to CT-FIRE source code folder (contains folders of CurveLab-2.1.2 and FIRE as well as other third-party code) and enter “ctFIRE” at the command window to run CT-FIRE. 
