@@ -27,5 +27,5 @@ Please Note: These installation instructions assume a general working knowledge 
 ## MATLAB source code Version
 1.	Download the MATLAB source code package([CT-FIRE 3.0](https://github.com/uw-loci/curvelets/releases/download/5.0/CurveletsSourceCode_CurveAlign5.0_CT-FIRE3.0.zip)) and decompress (unzip) it.
 2.	Browse to [CurveLab website](http://curvelet.org/download-secure.php?file=CurveLab-2.1.2.tar.gz) to register for an account to sign a licensing agreement, and download the CurveLab 2.1.2 MATLAB package.
-3.      Decompress (unzip) the CurveLab-2.1.2 package to the CT-FIRE source code folder (contains subfolder './CurveLab-2.1.2/fdct_wrapping_matlab')  
+3.      Decompress (unzip) the CurveLab-2.1.2 package to the CT-FIRE source code folder (contains subfolder './CurveLab-2.1.2/fdct_wrapping_matlab/')  
 4.	In MATLAB, go to CT-FIRE source code folder (contains folders of CurveLab-2.1.2 and FIRE as well as other third-party code) and enter “ctFIRE” at the command window to run CT-FIRE. 
