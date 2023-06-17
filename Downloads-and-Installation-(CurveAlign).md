@@ -17,7 +17,7 @@
 Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->MacOS---->applauncher (right-click and choose open).
 3. After 1 and 2, the main control graphical user interface will pop up.
 ## MATLAB source code version
-1. Download and unzip the Matlab m-files above. 
-1. Go to curvelet.org and register to sign a licensing agreement and download the CurveLab 2.1.2 MATLAB package. 
-1. Put the subfolder "fdct_wrapping_matlab" under the folder "CurveLab-2.1.2" to the CurveAlign folder, and add it to the MATLAB path. 
-1. With MATLAB's Current Folder set to the CurveAlign folder, enter "CurveAlign" at the command prompt to launch the GUI.
+1. Download the MATLAB source code package([CurveAlign 5.0](https://github.com/uw-loci/curvelets/releases/download/5.0/CurveletsSourceCode_CurveAlign5.0_CT-FIRE3.0.zip) and decompress (unzip) it.
+2. Browse to [CurveLab website](http://curvelet.org/download-secure.php?file=CurveLab-2.1.2.tar.gz) to register for an account to sign a licensing agreement, and download the CurveLab 2.1.2 MATLAB package.
+3. Decompress (unzip) the CurveLab-2.1.2 package to the CT-FIRE source code folder (contains subfolder './CurveLab-2.1.2/fdct_wrapping_matlab')  
+4. In MATLAB, go to CurveAlign source code folder (contains subfolders of "ctFIRE", "CurveLab-2.1.2" as well as other third-party code) and enter “CurveAlign” at the command window to launch CurveAlign.
