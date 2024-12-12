@@ -17,7 +17,7 @@ From CurveAign Version 4.0 on, there is a separate button named "BD Creation" to
 1. Orientation based on an absolute angle(angle between fiber and horizontal axis)  when there is no boundary involved, unit is in degrees, ranging from 0-180 degrees. It is the mean orientation calculated by circular statistics. Specifically, angles are multiplied by 2 first to be converted to [0 360] range to make the angles circular, then calculate the mean value of the circular angles, lastly, the mean value is divided by 2 to yield the orientation.
 1. Alignment is defined as the mean resultant vector length in circular statistics, ranging from 0 to 1, where 1 means all fibers are aligned in one direction while smaller values mean fibers are less aligned. It is called normalized vector sum of orientation vectors. Actually, it is the length of the sum of orientation vectors divided by the number of angles. To be noted, alignment calculation is based on absolute angles mentioned in (2). 
 ## Q5: How long does it take to launch the standalone app?
-It largely depends on the system configuration. It usually takes a little longer, e.g. a couple of minutes, if the app is run for the first time in a computer.  
+It largely depends on the system configuration. It usually takes a little longer, e.g. a couple of minutes, if the app is running for the first time in a computer.  
 ## Q6: Mac users: How to allow the system to launch a Mac app from an unidentified developer?
 Open Terminal and enter the following code to get your Anywhere option:
 sudo spctl --master-disable
@@ -50,5 +50,8 @@ For the image resolution, as a rule of thumb, the user should recognize the indi
 ## Q11 Can CurveAlign measure density?
 There are 3 kinds of density measurement: 1) In the main program, the density is calculated as the number of objects(eg fibers, fiber segments, or curvelets) within an ROI or an image; 2) The main program also calculates the density with respect to each object: 2a-box density, e.g. "box density 32" is defined as the number of objects within a square whose center is the center of each specified object(eg fiber) with a distance of 32 pixels to each side; 2b-distance based density, e.g 'dist to nearest 4' is defined as the average distance (in pixels) of the object(eg fiber) to its nearest 4 objects(eg fibers); 3) In the "Density Estimation "module in the ROI manager, the density is calculated as the number of pixels whose intensity is above the background threshold within the user-specified region(s). 
 To be noted, the minimum box size(MNS) is set to 32 by default; minimum nearest fibers(MNF) is set to 2 by default. 
+
+## Q12 Windows users: during the launching process, a Window pops up initially but then immediately closes. How to fix that?
+This is probably due to the action of the Windows Defender or other anti-virus software. Adding the executable APP(here, CurveAlign) to the list of trusted/allowed APPs should fix this issue.   
 
       
