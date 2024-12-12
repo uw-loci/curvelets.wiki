@@ -69,3 +69,5 @@ The users can follow the tutorials or protocols to test and choose a tool that b
 
 Once the CT-FIRE analysis is done for all the images, the individual fiber information can be combined directly or after run a "[CurveAlign](https://github.com/uw-loci/curvelets/wiki/Downloads-and-Installation-(CurveAlign))" feature extraction. Detailed guide can be seen [here](https://github.com/uw-loci/curvelets/blob/master/Doc/Options%20of%20combining%20the%20features%20based%20on%20individual%20fiber%20information.docx). 
 
+## Q17 Windows users: during the launching process, a Window pops up initially but then immediately closes. How to fix that?
+This is probably due to the action of the Windows Defender or other anti-virus software. Adding the executable APP(here, CT-FIRE) to the list of trusted/allowed APPs should fix this issue.  
