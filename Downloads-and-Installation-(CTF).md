@@ -17,7 +17,7 @@ Please Note: The MCR is compiled with Mac OS X El Capitan, version 10.11.6, and 
 3.	To launch the CT-FIRE APP
  Right click the APP (ctrl -click) —–>Show Package Contents —-> Contents—->MacOS—->applauncher (right-click and choose open)
 ### Linux Standalone (CurveAlign 6.0 or CT-FIRE 4.0)
-1.	Install MATLAB Compiler Runtime (MCR) software version R2023b(MCR23.2) for CA6.0 or CTF4.0) for Linux-64 bit systems. The MCR can be freely downloaded from the Mathworks, Inc.: [Linux MCR 2014b](https://ssd.mathworks.com/supportfiles/downloads/R2023b/Release/10/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2023b_Update_10_glnxa64.zip). Please refer to the Mathworks Website for installation instructions and troubleshooting.
+1.	Install MATLAB Compiler Runtime (MCR) software version R2023b(MCR23.2) for CA6.0 or CTF4.0) for Linux-64 bit systems. The MCR can be freely downloaded from the Mathworks, Inc.: [Linux MCR 2023b](https://ssd.mathworks.com/supportfiles/downloads/R2023b/Release/10/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2023b_Update_10_glnxa64.zip). Please refer to the Mathworks Website for installation instructions and troubleshooting.
 2.	Download the Linux standalone package to a location of user’s choice.
 3.	Decompress(unzip) the above package to a working directory of user’s choice .
 4.	 -to run the shell script, type
