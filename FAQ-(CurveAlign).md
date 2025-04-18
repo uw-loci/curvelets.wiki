@@ -54,4 +54,14 @@ To be noted, the minimum box size(MNS) is set to 32 by default; minimum nearest 
 ## Q12 Windows users: during the launching process, a Window pops up initially but then immediately closes. How to fix that?
 This is probably due to the action of the Windows Defender or other anti-virus software. Adding the executable APP(here, CurveAlign) to the list of trusted/allowed APPs should fix this issue.   
 
-      
+## Q13 how to run the command-line app in parallel?
+The newest version of command-line app can be found in the [CurveAlign6.0 release page](https://github.com/uw-loci/curvelets/releases/tag/6.0). The command-line app can do basic CT-FIRE individual fiber extraction and CurveAlign fiber feature extraction. Tutorials about the usage can be found in the [manual](https://github.com/uw-loci/curvelets/releases/download/6.0/Quick.manual.for.CurveAlign.command.line.mode03-26-2025.pdf). 
+Currently it does not support parallel processing but as a workaround user can use batch mode analysis to launch multiple instances. For example, to simultaneously using 3 CPU cores to run CT-FIRE fiber exaction for 12 image in the folder of "testImages_parallel_CL" in Linux, run the following shell script "./run_CurveAlign_paral.sh" 
+#!/bin/bash
+# Run three instances of CurveAlign with different parameters(image format .tif, analysis mode 1(CT-FIRE), range) in the background
+./run_CurveAlign_CommandLine.sh /usr/local/MATLAB/R2023b ./testImages_parallel_CL .tif 1 1:4 &
+./run_CurveAlign_CommandLine.sh /usr/local/MATLAB/R2023b ./testImages_parallel_CL .tif 1 5:8 &
+./run_CurveAlign_CommandLine.sh /usr/local/MATLAB/R2023b ./testImages_parallel_CL .tif 1 9:12 &
+
+# Wait for all background processes to finish (optional)
+wait
