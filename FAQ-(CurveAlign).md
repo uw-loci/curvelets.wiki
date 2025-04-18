@@ -66,4 +66,5 @@ Currently it does not support parallel processing but as a workaround user can u
 `./run_CurveAlign_CommandLine.sh /usr/local/MATLAB/R2023b ./testImages_parallel_CL .tif 1 9:12 &`
 
 `# Wait for all background processes to finish (optional)`
+
 `wait`
