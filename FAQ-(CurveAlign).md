@@ -61,6 +61,7 @@ Currently it does not support parallel processing but as a workaround user can u
 `#!/bin/bash`
 
 `# Run three instances of CurveAlign with different parameters in the background`
+
 `./run_CurveAlign_CommandLine.sh /usr/local/MATLAB/R2023b ./testImages_parallel_CL .tif 1 1:4 &`
 
 `./run_CurveAlign_CommandLine.sh /usr/local/MATLAB/R2023b ./testImages_parallel_CL .tif 1 5:8 &`
