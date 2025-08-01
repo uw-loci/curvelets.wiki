@@ -12,8 +12,8 @@ Besides directly processing region of interest (ROI) image of small size (128x12
 Liu, Y., Keikhosravi, A., Mehta, G.S., Drifka, C.R., and Eliceiri, K.W. (2017). Methods for quantifying fibrillar collagen alignment. In Fibrosis, (Springer), pp. 429–451.
 
 For all other parameters, refer to the following two resources:  
-Appendix A of this paper: https://github.com/uw-loci/curvelets/blob/master/FIRE/documentation/Stein08_FIRE.pdf  
-Parameters file: https://github.com/uw-loci/curvelets/blob/master/ctFIRE/param_FIREdef.m
+Appendix A of this paper: https://github.com/uw-loci/curvelets/blob/master/src/FIRE/documentation/Stein08_FIRE.pdf  
+Parameters file: https://github.com/uw-loci/curvelets/blob/master/src/CurveAlign_CT-FIRE/ctFIRE/param_FIREdef.m
 
 ## Q4: Can I export the coordinates of the points that form a fiber or create other measurements besides the default output ?
 Yes, but a customized Matlab script is needed to post-process a .mat file associated with each image under the “ctFIREout” folder. Currently,in the structure variable “data” included in the .mat file, we mainly use the following fiber network information:  
