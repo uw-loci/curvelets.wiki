@@ -27,7 +27,9 @@ then: launch the APP by:  Right click the APP(ctrl -click)----->Show Package Con
 lastly: if needed, in the System Settings>Privacy&Security, click "Open Anyway"
 
 option 2: in Mac OS 14 or lower, use the following steps to set the global security configurations. 
+
 Open Terminal and enter the following code to get your Anywhere option:
+
 sudo spctl --master-disable
 
 To get rid of the Anywhere option, you'll need to go to Terminal again, and this time type:
