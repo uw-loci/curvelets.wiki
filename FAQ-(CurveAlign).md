@@ -19,6 +19,14 @@ From CurveAign Version 4.0 on, there is a separate button named "BD Creation" to
 ## Q5: How long does it take to launch the standalone app?
 It largely depends on the system configuration. It usually takes a little longer, e.g. a couple of minutes, if the app is running for the first time in a computer.  
 ## Q6: Mac users: How to allow the system to launch a Mac app from an unidentified developer?
+
+option 1: In Mac OS 15 or higher, when the APP is launched, a message window may pop up showing the app "is damaged and can't be opened...".This is a security setting designed to protect the Mac users from potentially harmful downloads. The user can bypass the security warning by going to System Settings>Privacy&Security and clicking "Open Anyway" or by using the xattr -d com.apple.qurantine command in the Terminal to remove quarantine attributes.
+For example, to allow the system run an app named "APP.app",
+first: in the terminal, run the command: xattr -d com.apple.quarantine /path to APP.app
+then: launch the APP by:  Right click the APP(ctrl -click)----->Show Package Contents ----> Contents---->MacOS---->applauncher 
+lastly: if needed, in the System Settings>Privacy&Security, click "Open Anyway"
+
+option 2: in Mac OS 14 or lower, use the following steps to set the global security configurations. 
 Open Terminal and enter the following code to get your Anywhere option:
 sudo spctl --master-disable
 
